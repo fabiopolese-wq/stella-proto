@@ -36,8 +36,10 @@
     root.innerHTML=''; root.appendChild(frag); fit();
   }
   function fit(){
-    var s=Math.min(1,window.innerWidth/390);
+    var w=window.innerWidth,h=window.innerHeight;
+    var s=Math.min(1,w/390,h/844);
     root.style.transform='scale('+s+')';
+    root.style.marginLeft=w<391?Math.max(0,(w-390*s)/2)+'px':'';
     document.body.style.height=(844*s)+'px';
   }
   window.addEventListener('resize',fit);

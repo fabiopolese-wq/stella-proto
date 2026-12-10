@@ -28,6 +28,7 @@ a{color:#c62f1e}
 .hand{font-family:var(--font-hand,Caveat,cursive);font-weight:700;font-size:24px;color:#c62f1e}
 </style>
 
+<style>.col>*{flex-shrink:0}</style>
 </head>
 <body>
 <div id="app"></div>
@@ -35,7 +36,7 @@ a{color:#c62f1e}
 
 <div class="ph">
 <div style="height:52px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 20px"><div style="display:flex;align-items:center;gap:10px"><img src="img/9e0b2667c8aac6666c468d0b5fc7b1aa.jpg" alt="Stella" style="width:32px;height:32px;border-radius:50%;object-fit:cover;flex:none"><span style="font-weight:600;font-size:16px">Stella</span></div><span style="font-size:13px;color:#6b7684">3 of 5</span></div>
-<div style="flex:1;display:flex;flex-direction:column;gap:16px;padding:12px 20px 28px">
+<div class="col" style="flex:1;min-height:0;overflow-y:auto;scrollbar-width:none;display:flex;flex-direction:column;gap:14px;padding:8px 20px 24px">
 <h1 style="margin:0;font-size:28px;line-height:34px;letter-spacing:-.015em;font-weight:700">22 Harrow Court, Leeds</h1>
 <div class="bub">Here's what I already know about your place. That's the start of your plan.</div>
 <div class="grp">
@@ -44,6 +45,7 @@ a{color:#c62f1e}
 <div class="row"><span class="tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#142b35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18L12 4z"/><path d="M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/></svg></span><div style="min-width:0"><div class="nm">Council tax</div><div class="sm">Leeds City Council, band B</div></div></div>
 <div class="row"><span class="tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#142b35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg></span><div style="min-width:0"><div class="nm">Water</div><div class="sm">Yorkshire Water</div></div></div>
 </div>
+<details style="background:#fff;border:1px solid #ede6da;border-radius:16px;padding:12px 14px"><summary style="font-weight:600;font-size:15px;cursor:pointer;color:#02739f">Something not right? Change it</summary><div style="display:flex;flex-direction:column;gap:10px;margin-top:10px"><label class="sm">Energy supplier<select style="width:100%;font:inherit;font-size:15px;padding:10px 12px;border:1px solid #dce2df;border-radius:12px;background:#fff;color:#142b35;margin-top:4px"><option>Octopus Energy</option><option>British Gas</option><option>EDF</option><option>E.ON Next</option><option>OVO</option><option>Something else</option></select></label><label class="sm">Broadband provider<select style="width:100%;font:inherit;font-size:15px;padding:10px 12px;border:1px solid #dce2df;border-radius:12px;background:#fff;color:#142b35;margin-top:4px"><option>Not sure</option><option>Virgin Media</option><option>BT</option><option>Sky</option><option>TalkTalk</option><option>Something else</option></select></label><label class="sm">Council tax band<select style="width:100%;font:inherit;font-size:15px;padding:10px 12px;border:1px solid #dce2df;border-radius:12px;background:#fff;color:#142b35;margin-top:4px"><option>Band B</option><option>Band A</option><option>Band C</option><option>Band D</option><option>Not sure</option></select></label></div></details>
 <p class="sm" style="margin:0">I don't know your tariffs or prices yet. Your bills will tell me.</p>
 <div style="flex:1"></div>
 <a class="btn" href="Overpay.html">Next</a>

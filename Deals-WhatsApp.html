@@ -9,17 +9,68 @@
 
 <style>
 body{margin:0}
+a{color:#c62f1e}
+.ph{width:390px;height:844px;background:#fffcf8;color:#142b35;font-family:var(--font-sans,"Instrument Sans",system-ui,sans-serif);display:flex;flex-direction:column;box-sizing:border-box;overflow:hidden;position:relative}
+.scr{flex:1;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;display:flex;flex-direction:column;gap:16px;padding:4px 20px 20px}
+.scr::-webkit-scrollbar{display:none}
+.scr>*{flex-shrink:0}
+.btn{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;background:#c62f1e;color:#fff;font-weight:600;font-size:15px;text-decoration:none;border:0;font-family:inherit;width:100%}
+.ghost{background:transparent;color:#142b35;border:1px solid #dce2df}
+.grp{background:#fff;border:1px solid #ede6da;border-radius:18px;overflow:hidden}
+.row{display:flex;align-items:center;gap:14px;min-height:56px;padding:10px 16px;border-top:1px solid #f0ebe2;box-sizing:border-box;text-decoration:none;color:#142b35}
+.row:first-child{border-top:0}
+.tile{width:36px;height:36px;border-radius:12px;background:#f7f3ec;display:grid;place-items:center;flex:none}
+.nm{font-weight:600;font-size:16px;line-height:21px}
+.sm{font-size:14px;line-height:19px;color:#50616a}
+.val{margin-left:auto;font-weight:600;font-size:15px;white-space:nowrap;text-align:right}
+.pill{display:inline-block;font-size:11px;font-weight:700;line-height:16px;padding:1px 8px;border-radius:12px;letter-spacing:.03em}
+.ok{background:#e6f1ea;color:#1b6b44}.quiet{background:#f0ebe2;color:#50616a}.dark{background:#142b35;color:#fff}
+.bub{background:#ffe3ca;border-radius:18px 18px 18px 6px;padding:12px 14px;font-size:16px;line-height:22px}
+.lab{font-size:15px;font-weight:500;color:rgba(20,43,53,.7);margin:0}
+.eb{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#50616a;margin:0}
+.h2{margin:0;font-size:20px;line-height:24px;letter-spacing:-.01em;font-weight:700}
+.hero{background:#ffe3ca;border-radius:24px;padding:18px}
+.chk{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;align-items:start;font-size:15px;line-height:20px;padding:9px 0;border-top:1px solid #ede6da}
+.chk:first-child{border-top:0}
+.chk.no{color:#50616a}
+.doc{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #ede6da;border-radius:14px;padding:10px 12px;text-decoration:none;color:#142b35;font-size:14px;line-height:18px;font-weight:600}
+.foot{flex:none;display:flex;flex-direction:column;gap:8px;padding:12px 20px 24px;background:#fffcf8;border-top:1px solid #ede6da}
+.top{height:52px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 20px}
+.back{display:flex;align-items:center;gap:4px;font-size:15px;font-weight:600;color:#142b35;text-decoration:none;min-height:44px}
+.wa{background:#efeae2}
+.wbar{height:60px;flex:none;display:flex;align-items:center;gap:10px;padding:0 14px;background:#f6f5f3;border-bottom:1px solid #e0ddd6}
+.wmsgs{flex:1;display:flex;flex-direction:column;gap:8px;padding:16px 12px;justify-content:flex-end;overflow:hidden}
+.ws{align-self:flex-start;max-width:82%;background:#fff;border-radius:8px 8px 8px 2px;padding:8px 10px 6px;font-size:15px;line-height:20px;box-shadow:0 1px 0 rgba(0,0,0,.08);white-space:pre-line;flex:none}
+.wm{align-self:flex-end;max-width:82%;background:#d9fdd3;border-radius:8px 8px 2px 8px;padding:8px 10px 6px;font-size:15px;line-height:20px;box-shadow:0 1px 0 rgba(0,0,0,.08);flex:none}
+.wt{display:block;text-align:right;font-size:11px;color:#6b7684;margin-top:2px;white-space:normal}
+.wb{align-self:flex-start;width:82%;display:flex;flex-direction:column;gap:2px;margin-top:-5px;flex:none}
+.wb a,.wb span{display:block;background:#fff;border-radius:8px;text-align:center;padding:9px;color:#02739f;font-weight:600;font-size:14px;line-height:18px;text-decoration:none;box-shadow:0 1px 0 rgba(0,0,0,.08)}
+.wday{align-self:center;background:#fff;border-radius:8px;padding:4px 10px;font-size:12px;color:#50616a;margin:4px 0;flex:none}
+.wsys{align-self:center;background:#fff3c4;border-radius:8px;padding:4px 10px;font-size:12px;line-height:16px;color:#50616a;text-align:center;max-width:86%;flex:none}
+.wpdf{align-self:flex-start;max-width:82%;background:#fff;border-radius:8px;padding:8px;display:flex;gap:10px;align-items:center;box-shadow:0 1px 0 rgba(0,0,0,.08);flex:none}
+.wpdf i{flex:none;width:30px;height:36px;border-radius:4px;background:#e2463d;color:#fff;font:700 10px/36px sans-serif;text-align:center;font-style:normal}
+.wcard{align-self:flex-start;width:82%;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 0 rgba(0,0,0,.08);text-decoration:none;color:#142b35;flex:none}
+.wcard div{padding:10px 12px}
+.winput{flex:none;padding:8px 10px 24px;background:#f6f5f3}
+.skip{align-self:center;margin-top:6px;font-size:13px;font-weight:600;flex:none}
 </style>
 
+<style>
+.dc{background:#fff;border:1px solid #e3ddd2;border-radius:10px;padding:9px 10px;display:flex;flex-direction:column;gap:3px}
+.dc.pick{border:2px solid #142b35}
+.dt{display:flex;align-items:center;gap:6px;font-weight:700;font-size:15px}
+.dg{font-size:10px;font-weight:700;letter-spacing:.05em;padding:2px 6px;border-radius:4px;background:#e7f1fb;color:#1c5fa8}
+.dp{margin-left:auto;font-weight:700;font-size:17px}.dp span{font-size:11px;font-weight:400;color:#50616a}
+.dm{font-size:12px;color:#50616a;line-height:16px}
+.dr{font-size:12px;line-height:16px;color:#142b35}.dr b{color:#b7791f}
+.dn{font-size:12px;color:#1b6b44;font-weight:600}
+</style>
 </head>
 <body>
 <div id="app"></div>
 <template id="screen">
 
-<div style="width:390px;height:844px;position:relative;overflow:hidden;background:#fff">
-<img src="img/68135a32c267072c5e891ce988ba5a85.webp" width="390" height="844" alt="Stella on WhatsApp sends a picture of three broadband deals for 22 Harrow Court, picking Hyperoptic 500 at £24 a month, with buttons to switch to Hyperoptic, see all 42 deals, or get help choosing" style="display:block;width:390px;height:844px">
-<a href="Deals-All.html" aria-label="See all 42 deals" style="position:absolute;left:10px;right:60px;top:690px;height:40px;border-radius:12px"></a>
-</div>
+<div class="ph wa"><div class="wbar"><span style="font-size:22px;color:#142b35" aria-hidden="true">&lsaquo;</span><img src="img/9e0b2667c8aac6666c468d0b5fc7b1aa.jpg" alt="Stella" style="width:36px;height:36px;border-radius:50%;object-fit:cover;flex:none"><div><div style="font-weight:600;font-size:16px">Stella</div><div style="font-size:12px;color:#50616a">online</div></div></div><div class="wmsgs"><div class="wm">🎤 Voice note, 0:24<span class="wt">12:31</span></div><div style="align-self:flex-start;width:88%;background:#fff;border-radius:8px 8px 8px 2px;padding:8px;box-shadow:0 1px 0 rgba(0,0,0,.08);flex:none;display:flex;flex-direction:column;gap:6px"><div style="font-weight:700;font-size:15px">3 deals that fit, at 22 Harrow Court</div><div class="dc pick"><div class="dt">Hyperoptic 500<span class="dg">MY PICK</span><span class="dp">£24<span>/mo</span></span></div><div class="dm">500Mb · 18 months · £0 setup · Live by 12 Jan</div><div class="dr"><b>★ 4.4</b> customer rating · <u>Read reviews</u></div><div class="dn">£14 a month less than now. Low lag for gaming</div></div><div class="dc"><div class="dt">Vodafone 150<span class="dg">SHORTEST</span><span class="dp">£26<span>/mo</span></span></div><div class="dm">150Mb · 12 months · £0 setup · Live by 14 Jan</div><div class="dr"><b>★ 4.0</b> customer rating · <u>Read reviews</u></div><div class="dn">Fine for calls</div></div><div class="dc"><div class="dt">Sky Full Fibre 500<span class="dg">TV EXTRAS</span><span class="dp">£30<span>/mo</span></span></div><div class="dm">500Mb · 18 months · £5 setup · Live by 13 Jan</div><div class="dr"><b>★ 4.1</b> customer rating · <u>Read reviews</u></div><div class="dn">Good for sport</div></div><div style="font-size:11px;color:#6b7684">Ratings, reviews and prices are examples for this prototype.</div><div style="font-size:15px;line-height:20px">My pick is Hyperoptic: the fastest and the cheapest, and live before your Virgin Media deal ends. But it's your call. Which would you like?<span class="wt">12:32</span></div></div><div class="wb"><span>Switch to Hyperoptic</span><span>Switch to Vodafone</span><span>Switch to Sky</span><a href="Deals-All.html">See all 42 deals</a><span>Ask me about any of them</span></div></div><div class="winput"><div style="height:40px;border-radius:20px;background:#fff;color:#6b7684;font-size:15px;display:flex;align-items:center;padding:0 16px">Message</div></div></div>
 </template>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
 class Component extends DCLogic {
