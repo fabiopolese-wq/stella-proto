@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Add your energy bill</title>
+<link rel="stylesheet" href="ds/stella/tokens.css">
+<style>html,body{margin:0;background:#fffcf8}body{overflow-x:hidden}#app{width:390px;height:844px;transform-origin:0 0;margin:0}@media(min-width:391px){body{background:#efe9df}#app{margin:0 auto;transform:none!important;box-shadow:0 10px 40px rgba(20,43,53,.12)}}</style>
+
+<style>
+body{margin:0}
+a{color:#c62f1e}
+.ph{width:390px;height:844px;background:#fffcf8;color:#142b35;font-family:var(--font-sans,"Instrument Sans",system-ui,sans-serif);display:flex;flex-direction:column;box-sizing:border-box;overflow:hidden;position:relative}
+.btn{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;background:#c62f1e;color:#fff;font-weight:600;font-size:15px;text-decoration:none}
+.ghost{background:transparent;color:#142b35;border:1px solid #dce2df}
+.grp{background:#fff;border:1px solid #ede6da;border-radius:18px;overflow:hidden}
+.row{display:flex;align-items:center;gap:14px;min-height:56px;padding:8px 16px;border-top:1px solid #f0ebe2;box-sizing:border-box}
+.row:first-child{border-top:0}
+.tile{width:36px;height:36px;border-radius:12px;background:#f7f3ec;display:grid;place-items:center;flex:none}
+.nm{font-weight:600;font-size:16px;line-height:21px}
+.sm{font-size:14px;line-height:19px;color:#50616a}
+.val{margin-left:auto;font-weight:600;font-size:15px;white-space:nowrap;text-align:right}
+.pill{display:inline-block;font-size:11px;font-weight:600;line-height:16px;padding:1px 7px;border-radius:12px;margin-left:6px;vertical-align:1px}
+.ok{background:#e6f1ea;color:#1b6b44}.quiet{background:#f7f3ec;color:#50616a}.soft{background:#ffe3ca;color:#142b35}
+.bub{background:#ffe3ca;border-radius:18px 18px 18px 6px;padding:12px 14px;font-size:16px;line-height:22px}
+.lab{font-size:15px;font-weight:500;color:rgba(20,43,53,.65);margin:0 0 8px}
+.need{background:#ff665e;color:#142b35;border-radius:18px;padding:14px 16px}
+.hand{font-family:var(--font-hand,Caveat,cursive);font-weight:700;font-size:24px;color:#c62f1e}
+</style>
+
+</head>
+<body>
+<div id="app"></div>
+<template id="screen">
+
+<div class="ph" style="background:#142b35">
+<div style="flex:1;opacity:.35;background:#fffcf8"></div>
+<div style="position:absolute;left:0;right:0;bottom:0;background:#fffcf8;border-radius:22px 22px 0 0;padding:10px 20px 30px;display:flex;flex-direction:column;gap:14px">
+<div style="width:40px;height:5px;border-radius:4px;background:#dce2df;align-self:center"></div>
+<h2 style="margin:0;font-size:24px;line-height:30px;font-weight:700">Add your energy bill</h2>
+<p class="sm" style="margin:0;font-size:15px">Any recent bill works. It shows your tariff and how much you use.</p>
+<div class="grp">
+<a class="row" href="A-Plan.html" style="text-decoration:none;color:#142b35"><span class="tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#142b35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 20h16"/></svg></span><div><div class="nm">Upload a PDF</div><div class="sm">From your files or downloads</div></div><span style="margin-left:auto"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6b7684" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></a>
+<a class="row" href="A-Plan.html" style="text-decoration:none;color:#142b35"><span class="tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#142b35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 17-5-5-9 8"/></svg></span><div><div class="nm">Choose a screenshot</div><div class="sm">Of the email or your account page</div></div><span style="margin-left:auto"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6b7684" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></a>
+<a class="row" href="A-Plan.html" style="text-decoration:none;color:#142b35"><span class="tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#142b35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span><div><div class="nm">Take a photo</div><div class="sm">Of a paper bill</div></div><span style="margin-left:auto"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6b7684" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></a>
+</div>
+<div class="grp" style="padding:14px 16px;display:flex;flex-direction:column;gap:10px">
+<div><div class="nm">Or forward the email to me</div><div class="sm">This address is yours alone. Bills sent here only reach your plan.</div></div>
+<div style="display:flex;align-items:center;gap:8px;background:#f7f3ec;border-radius:12px;padding:10px 12px;font-size:15px;font-weight:600"><span style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">sam.k7q@bills.stella.house</span><button type="button" onClick="{{ copy }}" style="{{ copyStyle }}">{{ copyLabel }}</button></div>
+<a class="btn" href="A-Plan.html" style="background:#142b35">Open my email</a>
+</div>
+<div style="display:flex;align-items:center;gap:10px" class="sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#142b35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Or send it to me on WhatsApp</span></div>
+</div>
+</div>
+</template>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+constructor(props){ super(props); this.state={copied:false}; }
+renderVals() {
+var c=this.state.copied;
+var base={font:'inherit',fontSize:'14px',fontWeight:600,border:'1.5px solid #142b35',borderRadius:'999px',padding:'6px 14px',cursor:'pointer',flex:'none'};
+return {
+copyLabel:c?'Copied':'Copy',
+copyStyle:Object.assign({},base,c?{background:'#e6f1ea',color:'#1b6b44',borderColor:'#1b6b44'}:{background:'#fff',color:'#142b35'}),
+copy:()=>this.setState({copied:true})
+};
+}
+}
+</script>
+<script src="rt.js"></script>
+</body>
+</html>
