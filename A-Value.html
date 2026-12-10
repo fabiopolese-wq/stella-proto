@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What your saving could pay for</title>
+<link rel="stylesheet" href="ds/stella/tokens.css">
+<style>html,body{margin:0;background:#fffcf8}body{overflow-x:hidden}#app{width:390px;height:844px;transform-origin:0 0;margin:0}@media(min-width:391px){body{background:#efe9df}#app{margin:0 auto;transform:none!important;box-shadow:0 10px 40px rgba(20,43,53,.12)}}</style>
+
+<style>
+body{margin:0}
+a{color:#c62f1e}
+.ph{width:390px;height:844px;background:#ffe3ca;color:#142b35;font-family:var(--font-sans,"Instrument Sans",system-ui,sans-serif);display:flex;flex-direction:column;box-sizing:border-box;overflow:hidden;position:relative}
+.sm{font-size:14px;line-height:19px;color:#50616a}
+.eb{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#50616a;margin:0}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:999px;background:#c62f1e;color:#fff;font-weight:600;font-size:16px;text-decoration:none}
+.tick{display:flex;align-items:center;gap:10px;font-size:15px;line-height:20px}
+.tick i{width:22px;height:22px;border-radius:999px;background:#fffcf8;display:grid;place-items:center;flex:none}
+.illo{position:relative;flex:none;align-self:center;width:350px;height:274px;margin:0}
+.illo img{position:relative;z-index:1;display:block;width:350px;height:auto}
+.float{animation:float 5s ease-in-out infinite;transform-origin:50% 80%}
+.shadow{position:absolute;left:70px;right:70px;bottom:14px;height:16px;border-radius:50%;background:#d8955f;opacity:.28;filter:blur(6px);animation:shadow 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-7px) rotate(-.6deg)}}
+@keyframes shadow{0%,100%{transform:scaleX(1);opacity:.28}50%{transform:scaleX(.9);opacity:.18}}
+@media (prefers-reduced-motion:reduce){.float,.shadow{animation:none}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:14px;font-weight:600;line-height:18px;padding:8px 14px;border-radius:999px;border:1.5px solid #142b35;cursor:pointer}
+.hand{font-family:var(--font-hand,Caveat,cursive);font-weight:700;font-size:24px;line-height:1;color:#c62f1e}
+</style>
+
+</head>
+<body>
+<div id="app"></div>
+<template id="screen">
+
+<div class="ph">
+<div style="height:52px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 20px"><div style="display:flex;align-items:center;gap:10px"><img src="img/9e0b2667c8aac6666c468d0b5fc7b1aa.jpg" alt="Stella" style="width:32px;height:32px;border-radius:50%;object-fit:cover;flex:none"><span style="font-weight:600;font-size:16px">Stella</span></div><span class="sm">Plan ready</span></div>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 4px 20px 28px; height: 733px">
+
+<div style="flex:1"></div><div class="illo"><sc-if value="{{ isAway }}" hint-placeholder-val="{{ true }}"><img class="float" src="img/ca4c300b7ff4a73ddfcf781185ffe508.webp" width="350" height="269" alt="A small island with a beach hut, a sun lounger under an umbrella, a palm tree and calm sea" style="height:269px;object-fit:contain"></sc-if>
+<sc-if value="{{ isHome }}" hint-placeholder-val="{{ false }}"><img class="float" src="img/ef8ac91762cb9a0492dfb70e5eda0b24.webp" width="350" height="269" alt="A pot of kitchen utensils on a chopping board, with a tea towel and a small plant" style="height:269px;object-fit:contain"></sc-if>
+<sc-if value="{{ isPot }}" hint-placeholder-val="{{ false }}"><img class="float" src="img/a5f63ff2658e68fc2a5bc321f0f24ca7.webp" width="350" height="269" alt="A money pot catching a coin, with a rain cloud beside it" style="height:269px;object-fit:contain"></sc-if>
+<sc-if value="{{ isOther }}" hint-placeholder-val="{{ false }}"><img class="float" src="img/987c05603b2ebd8e8082cca6a7a32d7a.webp" width="350" height="269" alt="A wrapped present with a bow and sparkles" style="height:269px;object-fit:contain"></sc-if><i class="shadow" aria-hidden="true"></i></div><p class="eb" style="margin-top:8px">BACK IN YOUR POCKET EACH YEAR (EST.)</p>
+<div style="font-size:64px;line-height:64px;font-weight:700;letter-spacing:-.045em;margin:-8px 0 0">£534</div>
+<div style="flex: 1; width: 350px; height: 4px"></div><p style="margin:-6px 0 0;font-size:17px;line-height:22px;max-width:17em">Spend it on {{ goalLine }}, not on bills you're overpaying.</p>
+
+
+<div style="display:flex;flex-direction:column;gap:10px">
+<p style="margin:0;font-size:15px;font-weight:700">What's it for?</p>
+<div class="chips" role="group" aria-label="What the saving is for">
+<button type="button" class="chip" style="{{ awayStyle }}" aria-pressed="{{ awayOn }}" onClick="{{ pickAway }}">A weekend away</button>
+<button type="button" class="chip" style="{{ homeStyle }}" aria-pressed="{{ homeOn }}" onClick="{{ pickHome }}">Something for home</button>
+<button type="button" class="chip" style="{{ potStyle }}" aria-pressed="{{ potOn }}" onClick="{{ pickPot }}">A rainy day pot</button>
+<button type="button" class="chip" style="{{ otherStyle }}" aria-pressed="{{ otherOn }}" onClick="{{ pickOther }}">Something else</button>
+</div>
+</div>
+
+<div style="flex:1"></div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<a class="btn" href="A-Plan.html">I'm in. Show me the plan</a>
+<p class="sm" style="margin:0;text-align:center">4 switches. Nothing changes without your yes.</p>
+</div>
+</div>
+</div>
+</template>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+constructor(props){ super(props); this.state={goal:'away'}; }
+renderVals() {
+var g=this.state.goal;
+var on={background:'#142b35',color:'#fff'}; var off={background:'#fffcf8',color:'#142b35'};
+var lines={away:'a weekend away',home:'something for home',pot:'a rainy day pot',other:'what matters to you'};
+return {
+goalLine:lines[g], isAway:g==='away', isHome:g==='home', isPot:g==='pot', isOther:g==='other',
+awayStyle:g==='away'?on:off, homeStyle:g==='home'?on:off, potStyle:g==='pot'?on:off, otherStyle:g==='other'?on:off,
+awayOn:g==='away'?'true':'false', homeOn:g==='home'?'true':'false', potOn:g==='pot'?'true':'false', otherOn:g==='other'?'true':'false',
+pickAway:()=>this.setState({goal:'away'}), pickHome:()=>this.setState({goal:'home'}),
+pickPot:()=>this.setState({goal:'pot'}), pickOther:()=>this.setState({goal:'other'})
+};
+}
+}
+</script>
+<script src="rt.js"></script>
+</body>
+</html>

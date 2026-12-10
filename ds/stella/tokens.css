@@ -1,0 +1,157 @@
+/* Stella — generated from tokens.json */
+:root, [data-theme="light"] {
+  --paper: #fffcf8; /* The ground of every page. Warm white, never pure white. */
+  --paper-2: #f7f3ec; /* Grouped surfaces: tiles, quiet pills, tally boxes. */
+  --paper-3: #f0ebe2; /* Pressed states and the composer well. */
+  --ink: #142b35; /* Text and icons on paper, paper-2 and peach. 15.7:1 on paper. */
+  --ink-2: #50616a; /* Secondary text: a row's small line, subtitles. 6.25:1 on paper, 5.2:1 on peach. */
+  --ink-3: #6b7684; /* The floor for text: labels and timestamps on paper only. 4.51:1 on paper; don't use it on paper-2. */
+  --coral: #ff665e; /* Fills and icon glyphs only, and only when something needs a person: NeedCard, the needs Pill, the Go button. Ink on coral is 5.1:1. Never type. */
+  --coral-text: #c62f1e; /* Coral for type: links, danger rows, the soft 'add' rows. 5.37:1 on paper, 4.65:1 on peach. */
+  --peach: #ffe3ca; /* A ground only, never type: her chat bubbles, highlights, the house card, soft tiles. */
+  --rule: #dce2df; /* Hairlines between rows and around ghost buttons. Decorative, so below 3:1 by design. */
+  --ok: #1b6b44; /* Done and paid: the ok Pill and ticks. 5.9:1 on paper. */
+  --sam: #2b5fb8; /* A housemate's colour (the demo's Sam): their letter tile and chart slice. */
+  --priya: #a2367d; /* A housemate's colour (the demo's Priya): their letter tile and chart slice. */
+  --sp-card: #ffffff; /* The simpler kit's card (Group, NeedCard): white on the paper ground. */
+  --sp-edge: #ede6da; /* The 1px edge around a kit card. */
+  --sp-hair: #f0ebe2; /* The hairline between rows inside a kit card. */
+}
+:root {
+  --gut: 16px; /* The page's side gutter on a phone. */
+  --space-page: 16px; /* Between a kit page's parts (Page's gap). */
+  --space-sect: 8px; /* Between a Label and its Group. */
+  --space-row-x: 16px; /* A Row's side padding. */
+  --space-row-y: 8px; /* A Row's top and bottom padding; rows are at least 56px tall. */
+  --space-row-gap: 16px; /* Between a Row's tile, words and value. */
+  --radius-bar: 8px; /* The split Bar under a BigFigure. */
+  --radius-tile: 12px; /* A 36px Tile and a Pill. */
+  --radius-field: 12px; /* Selects and fields inside a card. */
+  --radius-logo: 14px; /* A 52px LogoTile. */
+  --radius-card: 18px; /* Group and NeedCard. */
+  --radius-chip: 24px; /* Filter Chips. */
+  --radius-round: 999px; /* Buttons and the tab bar's dot. */
+  --tile: 36px; /* A Row's icon or letter tile. */
+  --row-min: 56px; /* The shortest a Row may be. */
+  --tap-min: 44px; /* The smallest tap target: buttons, icon buttons. */
+  --header: 52px; /* Her header's height. */
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-hand: Caveat, "Bradley Hand", cursive;
+  --text-large: 700 2.125rem/2.5625rem var(--font-sans); /* The big step heading (.big). */
+  --text-page-title: 700 2rem/2.375rem var(--font-sans); /* A kit page's h1 (PageTitle). */
+  --text-t1: 700 1.75rem/2.125rem var(--font-sans); /* A page that opens on something's name (PageTitle small). */
+  --text-t2: 600 1.375rem/1.75rem var(--font-sans); /* Section titles. */
+  --text-t3: 600 1.25rem/1.5625rem var(--font-sans); /* Card titles. */
+  --text-body: 400 1.0625rem/1.375rem var(--font-sans); /* Running text and her lines. */
+  --text-callout: 600 1rem/1.3125rem var(--font-sans); /* A Row's name. */
+  --text-subhead: 400 0.9375rem/1.25rem var(--font-sans); /* A Row's small line, button labels. */
+  --text-footnote: 600 0.8125rem/1.125rem var(--font-sans); /* A Label over a Group, uppercase, in ink-3. */
+  --text-caption: 400 0.75rem/1rem var(--font-sans); /* Captions and timestamps. */
+  --text-caption-2: 600 0.6875rem/0.8125rem var(--font-sans); /* Tab bar labels and dots. */
+  --text-hand: 700 1.5rem/1 var(--font-hand); /* Her handwritten notes, in coral-text, once a screen at most. */
+}
+.large {
+  font-family: var(--font-sans);
+  font-size: 2.125rem;
+  line-height: 2.5625rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+.page-title {
+  font-family: var(--font-sans);
+  font-size: 2rem;
+  line-height: 2.375rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+.t1 {
+  font-family: var(--font-sans);
+  font-size: 1.75rem;
+  line-height: 2.125rem;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.t2 {
+  font-family: var(--font-sans);
+  font-size: 1.375rem;
+  line-height: 1.75rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.t3 {
+  font-family: var(--font-sans);
+  font-size: 1.25rem;
+  line-height: 1.5625rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.375rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.callout {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.3125rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.subhead {
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  line-height: 1.25rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.footnote {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  line-height: 1.125rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+.caption {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.caption-2 {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  line-height: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.hand {
+  font-family: var(--font-hand);
+  font-size: 1.5rem;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("fonts/instrument-sans-latin.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("fonts/instrument-sans-latin-ext.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Caveat";
+  src: url("fonts/caveat-latin-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

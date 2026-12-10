@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What else I compared</title>
+<link rel="stylesheet" href="ds/stella/tokens.css">
+<style>html,body{margin:0;background:#fffcf8}body{overflow-x:hidden}#app{width:390px;height:844px;transform-origin:0 0;margin:0}@media(min-width:391px){body{background:#efe9df}#app{margin:0 auto;transform:none!important;box-shadow:0 10px 40px rgba(20,43,53,.12)}}</style>
+
+<style>
+body{margin:0}
+a{color:#c62f1e}
+.ph{width:390px;height:844px;background:#fffcf8;color:#142b35;font-family:var(--font-sans,"Instrument Sans",system-ui,sans-serif);display:flex;flex-direction:column;box-sizing:border-box;overflow:hidden;position:relative}
+.scr{flex:1;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;display:flex;flex-direction:column;gap:16px;padding:4px 20px 20px}
+.scr::-webkit-scrollbar{display:none}
+.scr>*{flex-shrink:0}
+.btn{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;background:#c62f1e;color:#fff;font-weight:600;font-size:15px;text-decoration:none;border:0;font-family:inherit;width:100%}
+.ghost{background:transparent;color:#142b35;border:1px solid #dce2df}
+.grp{background:#fff;border:1px solid #ede6da;border-radius:18px;overflow:hidden}
+.row{display:flex;align-items:center;gap:14px;min-height:56px;padding:10px 16px;border-top:1px solid #f0ebe2;box-sizing:border-box;text-decoration:none;color:#142b35}
+.row:first-child{border-top:0}
+.tile{width:36px;height:36px;border-radius:12px;background:#f7f3ec;display:grid;place-items:center;flex:none}
+.nm{font-weight:600;font-size:16px;line-height:21px}
+.sm{font-size:14px;line-height:19px;color:#50616a}
+.val{margin-left:auto;font-weight:600;font-size:15px;white-space:nowrap;text-align:right}
+.pill{display:inline-block;font-size:11px;font-weight:700;line-height:16px;padding:1px 8px;border-radius:12px;letter-spacing:.03em}
+.ok{background:#e6f1ea;color:#1b6b44}.quiet{background:#f0ebe2;color:#50616a}.dark{background:#142b35;color:#fff}
+.bub{background:#ffe3ca;border-radius:18px 18px 18px 6px;padding:12px 14px;font-size:16px;line-height:22px}
+.lab{font-size:15px;font-weight:500;color:rgba(20,43,53,.7);margin:0}
+.eb{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#50616a;margin:0}
+.h2{margin:0;font-size:20px;line-height:24px;letter-spacing:-.01em;font-weight:700}
+.hero{background:#ffe3ca;border-radius:24px;padding:18px}
+.chk{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;align-items:start;font-size:15px;line-height:20px;padding:9px 0;border-top:1px solid #ede6da}
+.chk:first-child{border-top:0}
+.chk.no{color:#50616a}
+.doc{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #ede6da;border-radius:14px;padding:10px 12px;text-decoration:none;color:#142b35;font-size:14px;line-height:18px;font-weight:600}
+.foot{flex:none;display:flex;flex-direction:column;gap:8px;padding:12px 20px 24px;background:#fffcf8;border-top:1px solid #ede6da}
+.top{height:52px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 20px}
+.back{display:flex;align-items:center;gap:4px;font-size:15px;font-weight:600;color:#142b35;text-decoration:none;min-height:44px}
+.wa{background:#efeae2}
+.wbar{height:60px;flex:none;display:flex;align-items:center;gap:10px;padding:0 14px;background:#f6f5f3;border-bottom:1px solid #e0ddd6}
+.wmsgs{flex:1;display:flex;flex-direction:column;gap:8px;padding:16px 12px;justify-content:flex-end;overflow:hidden}
+.ws{align-self:flex-start;max-width:82%;background:#fff;border-radius:8px 8px 8px 2px;padding:8px 10px 6px;font-size:15px;line-height:20px;box-shadow:0 1px 0 rgba(0,0,0,.08);white-space:pre-line;flex:none}
+.wm{align-self:flex-end;max-width:82%;background:#d9fdd3;border-radius:8px 8px 2px 8px;padding:8px 10px 6px;font-size:15px;line-height:20px;box-shadow:0 1px 0 rgba(0,0,0,.08);flex:none}
+.wt{display:block;text-align:right;font-size:11px;color:#6b7684;margin-top:2px;white-space:normal}
+.wb{align-self:flex-start;width:82%;display:flex;flex-direction:column;gap:2px;margin-top:-5px;flex:none}
+.wb a,.wb span{display:block;background:#fff;border-radius:8px;text-align:center;padding:9px;color:#02739f;font-weight:600;font-size:14px;line-height:18px;text-decoration:none;box-shadow:0 1px 0 rgba(0,0,0,.08)}
+.wday{align-self:center;background:#fff;border-radius:8px;padding:4px 10px;font-size:12px;color:#50616a;margin:4px 0;flex:none}
+.wsys{align-self:center;background:#fff3c4;border-radius:8px;padding:4px 10px;font-size:12px;line-height:16px;color:#50616a;text-align:center;max-width:86%;flex:none}
+.wpdf{align-self:flex-start;max-width:82%;background:#fff;border-radius:8px;padding:8px;display:flex;gap:10px;align-items:center;box-shadow:0 1px 0 rgba(0,0,0,.08);flex:none}
+.wpdf i{flex:none;width:30px;height:36px;border-radius:4px;background:#e2463d;color:#fff;font:700 10px/36px sans-serif;text-align:center;font-style:normal}
+.wcard{align-self:flex-start;width:82%;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 0 rgba(0,0,0,.08);text-decoration:none;color:#142b35;flex:none}
+.wcard div{padding:10px 12px}
+.winput{flex:none;padding:8px 10px 24px;background:#f6f5f3}
+.skip{align-self:center;margin-top:6px;font-size:13px;font-weight:600;flex:none}
+</style>
+
+</head>
+<body>
+<div id="app"></div>
+<template id="screen">
+
+<div class="ph"><div class="top"><a class="back" href="Ins-Rec.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#142b35" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>My recommendation</a><img src="img/9e0b2667c8aac6666c468d0b5fc7b1aa.jpg" alt="Stella" style="width:32px;height:32px;border-radius:50%;object-fit:cover;flex:none"></div><div class="scr">
+<h1 style="margin:8px 0 0;font-size:30px;line-height:36px;letter-spacing:-.02em;font-weight:700">What else I compared</h1>
+<p class="sm" style="margin:0">I searched 9 insurers for your cover. These came closest. You can pick either instead.</p>
+<div style="background:#fff;border:1.5px solid #ff665e;border-radius:18px;padding:14px 16px"><div style="display:flex;align-items:center;gap:8px"><span class="nm">Paymentshield</span><span class="pill dark">My pick</span><span class="val">£8.20<span style="font-weight:400;color:#50616a"> a month</span></span></div><p class="sm" style="margin:6px 0 0">Covers everything you asked for, with the strongest cover for your landlord&#x27;s fixtures.</p></div>
+<div style="background:#fff;border:1px solid #ede6da;border-radius:18px;padding:14px 16px"><div style="display:flex;align-items:center;gap:8px"><span class="nm">Aviva</span><span class="pill quiet">Cheaper</span><span class="val">£6.90<span style="font-weight:400;color:#50616a"> a month</span></span></div><p class="sm" style="margin:6px 0 0">Nothing covered away from home, so your laptop wouldn&#x27;t be covered on the train. Landlord&#x27;s fixtures only up to £1,000.</p><a class="btn ghost" href="Ins-Confirm.html" style="min-height:44px;font-size:14px;margin-top:10px">Choose Aviva instead</a></div>
+<div style="background:#fff;border:1px solid #ede6da;border-radius:18px;padding:14px 16px"><div style="display:flex;align-items:center;gap:8px"><span class="nm">LV</span><span class="val">£10.00<span style="font-weight:400;color:#50616a"> a month</span></span></div><p class="sm" style="margin:6px 0 0">The same cover with a £50 excess. Worth it if you&#x27;d rather pay more each month and less when you claim.</p><a class="btn ghost" href="Ins-Confirm.html" style="min-height:44px;font-size:14px;margin-top:10px">Choose LV instead</a></div>
+<p class="sm" style="margin:0">The other 6 cost more for the same cover, or left out your laptop and phone.</p>
+</div></div>
+</template>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+<script src="rt.js"></script>
+</body>
+</html>

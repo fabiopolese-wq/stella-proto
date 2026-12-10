@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bill added</title>
+<link rel="stylesheet" href="ds/stella/tokens.css">
+<style>html,body{margin:0;background:#fffcf8}body{overflow-x:hidden}#app{width:390px;height:844px;transform-origin:0 0;margin:0}@media(min-width:391px){body{background:#efe9df}#app{margin:0 auto;transform:none!important;box-shadow:0 10px 40px rgba(20,43,53,.12)}}</style>
+
+<style>
+body{margin:0}
+a{color:#c62f1e}
+.ph{width:390px;height:844px;background:#fffcf8;color:#142b35;font-family:var(--font-sans,"Instrument Sans",system-ui,sans-serif);display:flex;flex-direction:column;box-sizing:border-box;overflow:hidden;position:relative}
+.btn{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;background:#c62f1e;color:#fff;font-weight:600;font-size:15px;text-decoration:none}
+.ghost{background:transparent;color:#142b35;border:1px solid #dce2df}
+.grp{background:#fff;border:1px solid #ede6da;border-radius:18px;overflow:hidden}
+.row{display:flex;align-items:center;gap:14px;min-height:56px;padding:8px 16px;border-top:1px solid #f0ebe2;box-sizing:border-box}
+.row:first-child{border-top:0}
+.tile{width:36px;height:36px;border-radius:12px;background:#f7f3ec;display:grid;place-items:center;flex:none}
+.nm{font-weight:600;font-size:16px;line-height:21px}
+.sm{font-size:14px;line-height:19px;color:#50616a}
+.val{margin-left:auto;font-weight:600;font-size:15px;white-space:nowrap;text-align:right}
+.pill{display:inline-block;font-size:11px;font-weight:600;line-height:16px;padding:1px 7px;border-radius:12px;margin-left:6px;vertical-align:1px}
+.ok{background:#e6f1ea;color:#1b6b44}.quiet{background:#f7f3ec;color:#50616a}.soft{background:#ffe3ca;color:#142b35}
+.bub{background:#ffe3ca;border-radius:18px 18px 18px 6px;padding:12px 14px;font-size:16px;line-height:22px}
+.lab{font-size:15px;font-weight:500;color:rgba(20,43,53,.65);margin:0 0 8px}
+.need{background:#ff665e;color:#142b35;border-radius:18px;padding:14px 16px}
+.hand{font-family:var(--font-hand,Caveat,cursive);font-weight:700;font-size:24px;color:#c62f1e}
+</style>
+
+</head>
+<body>
+<div id="app"></div>
+<template id="screen">
+
+<div class="ph">
+<div style="height:52px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 20px"><div style="display:flex;align-items:center;gap:10px"><img src="img/9e0b2667c8aac6666c468d0b5fc7b1aa.jpg" alt="Stella" style="width:32px;height:32px;border-radius:50%;object-fit:cover;flex:none"><span style="font-weight:600;font-size:16px">Stella</span></div></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:14px;padding:4px 20px 16px;overflow:hidden">
+<h1 style="margin:0;font-size:28px;line-height:34px;letter-spacing:-.015em;font-weight:700">Your plan</h1>
+<div><div style="font-size:40px;line-height:44px;font-weight:700;letter-spacing:-.03em">About £670<span style="font-size:18px;letter-spacing:0;color:#50616a"> a year</span></div>
+<p class="sm" style="margin:4px 0 0">3 bills to go before your plan is exact.</p></div>
+<div class="need"><div style="font-size:13px;font-weight:600">Next</div><div style="font-weight:600;font-size:17px;line-height:22px;margin-top:2px">Add your energy bill</div><div style="font-size:14px;line-height:19px;margin-top:2px">It shows your tariff, so I can tell if you're on a bad one.</div><a href="B-Add.html" style="display:inline-flex;margin-top:10px;min-height:40px;align-items:center;padding:0 16px;border-radius:999px;background:#142b35;color:#fff;font-weight:600;font-size:14px;text-decoration:none">Add energy bill</a></div>
+<div class="grp"><a class="row" href="Deals-Ask.html" style="color:inherit;text-decoration:none"><span class="tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#142b35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0"/><path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><circle cx="12" cy="20" r=".5"/></svg></span><div style="min-width:0"><div class="nm">Broadband<span class="pill ok">Found</span></div><div class="sm">Virgin Media, £38/mo, ends 14 Jan</div></div><span class="val">£168</span></a><div class="row"><span class="tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#142b35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><div style="min-width:0"><div class="nm">Energy<span class="pill quiet">Estimate</span></div><div class="sm">Octopus Energy. Your bill shows the tariff</div></div><span class="val">~£180</span></div><div class="row"><span class="tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#142b35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><div style="min-width:0"><div class="nm">Mobile<span class="pill quiet">Estimate</span></div><div class="sm">UK average</div></div><span class="val">~£100</span></div><div class="row"><span class="tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#142b35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg></span><div style="min-width:0"><div class="nm">Subscriptions<span class="pill quiet">Estimate</span></div><div class="sm">UK household average</div></div><span class="val">~£170</span></div><div class="row"><span class="tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#142b35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg></span><div style="min-width:0"><div class="nm">Home insurance<span class="pill soft">Missing</span></div><div class="sm">Add your policy</div></div><span class="val" style="color:#c62f1e">+ Add</span></div></div>
+<div style="position:absolute;left:20px;right:20px;top:60px;background:#142b35;color:#fff;border-radius:14px;padding:12px 14px;font-size:15px;line-height:20px;display:flex;gap:10px;align-items:flex-start"><span aria-hidden="true">✓</span><span>Got it. Virgin Media, £38 a month, ends 14 January.</span></div>
+</div>
+<nav style="flex:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #dce2df;padding:8px 6px 22px;background:#fffcf8"><div style="display:grid;justify-items:center;align-content:center;min-height:46px;font-size:10px;line-height:12px;letter-spacing:.005em;color:#142b35;font-weight:700"><i style="display:grid;place-items:center;width:34px;height:34px"><img src="iso/house.png" width="32" height="32" alt="" style="display:block;transform:scale(1.12)"></i>Home</div><div style="display:grid;justify-items:center;align-content:center;min-height:46px;font-size:10px;line-height:12px;letter-spacing:.005em;color:#50616a;font-weight:600"><i style="display:grid;place-items:center;width:34px;height:34px"><img src="iso/doc.png" width="32" height="32" alt="" style="display:block;filter:grayscale(1) sepia(.2);opacity:.78"></i>Filing cabinet</div><div style="display:grid;justify-items:center;align-content:center;min-height:46px;font-size:10px;line-height:12px;letter-spacing:.005em;color:#50616a;font-weight:600"><i style="display:grid;place-items:center;width:34px;height:34px"><img src="iso/people.png" width="32" height="32" alt="" style="display:block;filter:grayscale(1) sepia(.2);opacity:.78"></i>You</div></nav>
+</div>
+</template>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+<script src="rt.js"></script>
+</body>
+</html>
